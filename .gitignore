@@ -1,0 +1,60 @@
+# Build directories
+build/
+cmake-build-*/
+dist/
+*.out
+*.elf
+*.bin
+*.hex
+
+# Conan
+conan.lock
+conanbuild.sh
+conanrun.sh
+deactivate_conanbuild.sh
+deactivate_conanrun.sh
+*.conan2/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.map
+
+# Clang
+.clangd/
+compile_commands.json
